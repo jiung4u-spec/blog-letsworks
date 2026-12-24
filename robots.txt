@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://blog.letsworks.net/sitemap.xml
